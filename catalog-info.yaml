@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: hello-github-actions
+  description: >
+    GitHub Actions + Docker practice.
+  annotations:
+    github.com/project-slug: linuxlsr/hello-github-actions
+  tags:
+    - github-actions
+    - docker
+spec:
+  type: other
+  lifecycle: experimental
+  owner: user:linuxlsr
